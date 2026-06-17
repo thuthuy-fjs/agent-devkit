@@ -1,0 +1,35 @@
+name: agent-devkit
+version: 0.1.0
+
+workflow:
+  canonical_file: AGENT_WORKFLOW.md
+  require_plan_for:
+    - multi_file_change
+    - risky_change
+    - unclear_scope
+    - production_debugging
+  require_review: true
+  require_verification: true
+
+memory:
+  project: memory/PROJECT.md
+  decisions: memory/DECISIONS.md
+  user_preferences: memory/USER_PREFERENCES.md
+  handoff: memory/HANDOFF.md
+  forbidden:
+    - secrets
+    - credentials
+    - raw_tokens
+    - private_keys
+
+skills:
+  directory: skills
+  template: skills/SKILL_TEMPLATE.md
+
+verification:
+  matrix: verification/VERIFICATION_MATRIX.md
+  command_log_template: verification/COMMAND_LOG_TEMPLATE.md
+
+review:
+  checklist: review/REVIEW_CHECKLIST.md
+  pr_template: review/PR_TEMPLATE.md
