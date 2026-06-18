@@ -24,7 +24,7 @@ memory:
 
 skills:
   directory: skills
-  template: skills/SKILL_TEMPLATE.md
+  template: skill-resources/SKILL_TEMPLATE.md
 
 verification:
   matrix: verification/VERIFICATION_MATRIX.md

@@ -15,7 +15,7 @@ required_files=(
   "planning/TASK_BRIEF_TEMPLATE.md"
   "review/REVIEW_CHECKLIST.md"
   "review/PR_TEMPLATE.md"
-  "skills/SKILL_TEMPLATE.md"
+  "skill-resources/SKILL_TEMPLATE.md"
   "verification/VERIFICATION_MATRIX.md"
   "verification/COMMAND_LOG_TEMPLATE.md"
 )

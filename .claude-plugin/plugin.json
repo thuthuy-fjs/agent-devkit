@@ -1,0 +1,8 @@
+{
+  "name": "devkit",
+  "description": "A lightweight workflow kit for agents that need planning, memory, verification, reusable skills, and review before handoff.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Agent Devkit"
+  }
+}

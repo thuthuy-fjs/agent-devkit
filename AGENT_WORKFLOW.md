@@ -27,7 +27,7 @@ Skip a written plan only for simple questions, tiny edits, or direct command req
 
 ## 3. Skill Selection
 
-Before implementation, check `skills/` for a relevant skill.
+Before implementation, check available agent skills for a relevant workflow.
 
 Use a skill when:
 
@@ -35,7 +35,7 @@ Use a skill when:
 - The task involves a specialized domain.
 - The task has high risk or repeated operational steps.
 
-If no skill matches, continue with repository conventions and consider adding a skill after the task if the workflow is likely to repeat.
+If no skill matches, continue with repository conventions and consider adding a skill after the task if the workflow is likely to repeat. Use `skill-resources/SKILL_TEMPLATE.md` and `skill-resources/examples/` when drafting a new reusable workflow.
 
 ## 4. Implementation
 

@@ -1,0 +1,26 @@
+{
+  "name": "devkit",
+  "version": "0.1.0",
+  "description": "A lightweight workflow kit for agents that need planning, memory, verification, reusable skills, and review before handoff.",
+  "author": {
+    "name": "Agent Devkit"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Devkit",
+    "shortDescription": "Planning, memory, verification, skills, and review workflows.",
+    "longDescription": "A lightweight workflow kit for coding agents that need a repeatable delivery process with planning, durable context, verification evidence, reusable skills, review discipline, and handoff notes.",
+    "developerName": "Agent Devkit",
+    "category": "Productivity",
+    "capabilities": [
+      "Workflow",
+      "Review",
+      "Verification"
+    ],
+    "defaultPrompt": [
+      "Use Agent Devkit for this task.",
+      "Plan, verify, and review this change."
+    ],
+    "brandColor": "#3B82F6"
+  }
+}

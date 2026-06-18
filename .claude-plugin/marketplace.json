@@ -1,0 +1,23 @@
+{
+  "name": "agent-devkit",
+  "owner": {
+    "name": "Agent Devkit"
+  },
+  "description": "Reusable agent workflows for planning, memory, verification, skills, and review.",
+  "plugins": [
+    {
+      "name": "devkit",
+      "source": "./",
+      "description": "A lightweight workflow kit for agents that need planning, memory, verification, reusable skills, and review before handoff.",
+      "version": "0.1.0",
+      "category": "Productivity",
+      "tags": [
+        "workflow",
+        "planning",
+        "verification",
+        "review",
+        "skills"
+      ]
+    }
+  ]
+}
