@@ -12,6 +12,7 @@ required_files=(
   "memory/USER_PREFERENCES.md"
   "memory/HANDOFF.md"
   "planning/PLAN_TEMPLATE.md"
+  "planning/PRD_SCOPE.md"
   "planning/TASK_BRIEF_TEMPLATE.md"
   "review/REVIEW_CHECKLIST.md"
   "review/PR_TEMPLATE.md"

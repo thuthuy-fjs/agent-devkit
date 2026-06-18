@@ -9,6 +9,8 @@ Use when the user invokes `/devkit:review [name]`.
 
 Input: `$ARGUMENTS` is the change name. If empty, list likely specs under `.devkit/specs/` and ask which one to review.
 
+Apply `planning/PRD_SCOPE.md` when the review is based on a PRD. Refresh the checklist for that PRD or named change only.
+
 ## Workflow
 
 1. Locate `.devkit/specs/<name>/proposal.md`, `design.md`, and `tasks.md`.

@@ -9,6 +9,8 @@ Use when the user invokes `/devkit:propose [description]`.
 
 Input: `$ARGUMENTS` is the change description. If it is empty, ask for the change name and goal.
 
+Apply `planning/PRD_SCOPE.md` when the description points to a PRD. Generate the proposal package for that PRD only.
+
 ## Workflow
 
 1. Pick a stable kebab-case change name from the description.

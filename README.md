@@ -7,6 +7,7 @@ This repository can be used directly as a Codex plugin marketplace and a Claude 
 ## What This Provides
 
 - Planning: a repeatable plan format with status tracking.
+- PRD scoping: commands target the current PRD only instead of every PRD in the repository.
 - Memory: durable project facts, decisions, user preferences, and handoff notes.
 - Verification: command-based and manual checks with evidence.
 - Skills: reusable task-specific procedures.
@@ -36,6 +37,7 @@ agent-devkit/
     USER_PREFERENCES.md
     HANDOFF.md
   planning/
+    PRD_SCOPE.md
     PLAN_TEMPLATE.md
     TASK_BRIEF_TEMPLATE.md
   review/
@@ -61,12 +63,25 @@ agent-devkit/
 Use [AGENT_WORKFLOW.md](./AGENT_WORKFLOW.md) as the canonical process. Agents should:
 
 1. Read memory files relevant to the task.
-2. Create or update a plan for non-trivial work.
-3. Use a matching skill when one exists.
-4. Implement the smallest coherent change.
-5. Run verification and record evidence.
-6. Review before final response or PR.
-7. Update memory when the task changes durable project knowledge.
+2. Apply [PRD_SCOPE.md](./planning/PRD_SCOPE.md) when the task is based on a PRD or requirements document.
+3. Create or update a plan for non-trivial work.
+4. Use a matching skill when one exists.
+5. Implement the smallest coherent change.
+6. Run verification and record evidence.
+7. Review before final response or PR.
+8. Update memory when the task changes durable project knowledge.
+
+## PRD Scope
+
+Devkit commands apply to the current PRD only. The current PRD is resolved from command arguments first, then the PRD mentioned or attached in the active Codex or Claude thread, then `.devkit/current-prd`.
+
+Example pointer file:
+
+```text
+docs/prd/payment-refund.md
+```
+
+If multiple PRDs match, the agent must ask which PRD to use instead of updating every PRD.
 
 ## Quick Start
 

@@ -10,12 +10,13 @@ Use `${CLAUDE_SKILL_DIR}` when running under Claude Code to locate this skill di
 ## Workflow
 
 1. Read `AGENT_WORKFLOW.md` from the plugin root.
-2. Check relevant files under `memory/` before making assumptions.
-3. Use `planning/PLAN_TEMPLATE.md` for non-trivial, risky, unclear, or multi-file work.
-4. Check `skill-resources/examples/` and `skill-resources/SKILL_TEMPLATE.md` before creating a repeated workflow.
-5. Use `verification/VERIFICATION_MATRIX.md` to choose checks and `verification/COMMAND_LOG_TEMPLATE.md` when evidence should be preserved.
-6. Use `review/REVIEW_CHECKLIST.md` before handoff.
-7. Update `memory/` only for durable project facts, decisions, preferences, or unfinished handoff context. Do not store secrets.
+2. If the task is based on a PRD or requirements document, read `planning/PRD_SCOPE.md` and apply it before planning or editing.
+3. Check relevant files under `memory/` before making assumptions.
+4. Use `planning/PLAN_TEMPLATE.md` for non-trivial, risky, unclear, or multi-file work.
+5. Check `skill-resources/examples/` and `skill-resources/SKILL_TEMPLATE.md` before creating a repeated workflow.
+6. Use `verification/VERIFICATION_MATRIX.md` to choose checks and `verification/COMMAND_LOG_TEMPLATE.md` when evidence should be preserved.
+7. Use `review/REVIEW_CHECKLIST.md` before handoff.
+8. Update `memory/` only for durable project facts, decisions, preferences, or unfinished handoff context. Do not store secrets.
 
 ## References
 
@@ -23,6 +24,7 @@ Use `${CLAUDE_SKILL_DIR}` when running under Claude Code to locate this skill di
 - `config/devkit.yml`: devkit configuration and required files.
 - `memory/`: durable project facts, decisions, preferences, and handoff.
 - `planning/`: plan and task brief templates.
+- `planning/PRD_SCOPE.md`: current-PRD scoping rule.
 - `review/`: review checklist and PR template.
 - `verification/`: verification matrix and command log template.
 - `skill-resources/`: skill template and example workflows.

@@ -9,9 +9,10 @@ Use when the user invokes `/devkit:sync`.
 
 ## Workflow
 
-1. Scan source code for ORM models, schema definitions, and REST routes.
-2. Compare discovered facts with current docs.
-3. Write `.devkit/docs/sync-proposal.md` with proposed updates and checkboxes.
-4. Do not modify canonical docs.
+1. Apply `planning/PRD_SCOPE.md` when a current PRD is selected.
+2. Scan only source areas relevant to the current PRD unless the user explicitly asks for a global sync.
+3. Compare discovered facts with current docs.
+4. Write `.devkit/docs/sync-proposal.md` with proposed updates and checkboxes.
+5. Do not modify canonical docs.
 
 The output must be reviewable by a human before `/devkit:apply-sync`.

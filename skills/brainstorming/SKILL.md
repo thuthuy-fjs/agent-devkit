@@ -10,6 +10,7 @@ Use when the user invokes `/devkit:brainstorming`.
 ## Rules
 
 - Discussion only: do not edit files or run write commands unless the user explicitly asks to save the design log.
+- If the discussion is based on a PRD, apply `planning/PRD_SCOPE.md` and keep the discussion scoped to the current PRD.
 - Inspect code only when it helps ground the discussion.
 - Surface tradeoffs, constraints, risks, and unknowns.
 - Keep multiple viable options alive until the user selects one.

@@ -30,6 +30,11 @@ verification:
   matrix: verification/VERIFICATION_MATRIX.md
   command_log_template: verification/COMMAND_LOG_TEMPLATE.md
 
+prd_scope:
+  rule: planning/PRD_SCOPE.md
+  pointer_file: .devkit/current-prd
+  default: current_prd_only
+
 review:
   checklist: review/REVIEW_CHECKLIST.md
   pr_template: review/PR_TEMPLATE.md

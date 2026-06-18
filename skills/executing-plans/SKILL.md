@@ -14,9 +14,10 @@ Before implementation, confirm there is an approved plan. If approval is unclear
 ## Workflow
 
 1. Read the plan and identify the next incomplete step.
-2. Execute one coherent step at a time.
-3. Run the verification listed for that step.
-4. Update the plan status with evidence.
-5. Pause at major checkpoints for review before continuing.
+2. Apply `planning/PRD_SCOPE.md` if the plan is tied to a PRD, and execute only that PRD's plan.
+3. Execute one coherent step at a time.
+4. Run the verification listed for that step.
+5. Update the plan status with evidence.
+6. Pause at major checkpoints for review before continuing.
 
 Do not skip failed verification. Report the failure and fix or ask for direction.
